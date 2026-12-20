@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+
+# Secrets & Environment
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials*.json
+
+# Local runtime database, logs & generated exports
+data/*.db
+data/*.sqlite*
+data/app.log
+data/reports/*.pdf
+data/reports/*.csv
+data/reports/*.json
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
